@@ -43,11 +43,11 @@ set $screenshot grim -g "$(slurp)" - | swappy -f -
 # This will lock your screen after 300 seconds of inactivity, then turn off
 # your displays after another 300 seconds, and turn your screens back on when
 # resumed. It will also lock your screen before your computer goes to sleep.
-exec_always awww-daemon
-exec_always nm-applet
-exec_always blueman-applet
-exec_always systemctl --user start hyprpolkitagent
-exec_always swayosd-server
+exec awww-daemon
+exec nm-applet
+exec blueman-applet
+exec systemctl --user start hyprpolkitagent
+exec swayosd-server
 
 #let kitty have normal border
 for_window [app_id="kitty"] border normal
