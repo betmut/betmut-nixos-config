@@ -17,6 +17,8 @@ set $right l
 set $term kitty
 # Your preferred application launcher
 set $menu rofi -show drun
+# Screenshot
+set $screenshot grim -g "$(slurp)" - | swappy -f -
 
 ### Output configuration
 #
@@ -45,7 +47,6 @@ exec_always awww-daemon
 exec_always nm-applet
 exec_always blueman-applet
 exec_always systemctl --user start hyprpolkitagent
-exec_always hypridle
 exec_always swayosd-server
 
 #let kitty have normal border
@@ -250,6 +251,7 @@ bindsym --locked XF86PowerOff exec $NIXOS_CONFIG/desktop-environment/wlogout/lau
 
     # Special key to take a screenshot with grim
     bindsym Print exec grim
+    bindsym $mod+Shift+p exec $screenshot
 
 #
 # Status Bar:
