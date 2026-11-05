@@ -51,6 +51,7 @@ exec swayosd-server
 
 #let kitty have normal border
 for_window [app_id="kitty"] border normal
+for_window [app_id="foot"] border normal
 
 # title bar/border behaviour
 default_border pixel 2
@@ -62,6 +63,12 @@ client.focused         #e78a4e    #282828      #d4be98    #81a9c3     #e78a4e
 # title bar font
 font pango:Hasklug Nerd Font Mono 11
 
+# Hide cursor while typing
+seat "*" {
+  hide_cursor when-typing enable
+  # hide after 5000 ms (5 seconds) of no movement
+  hide_cursor 5000  			
+}
 
 ### Input configuration
 #

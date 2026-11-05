@@ -653,16 +653,16 @@
         "nixvim": "nixvim_2"
       },
       "locked": {
-        "lastModified": 1792926747,
-        "narHash": "sha256-762i5jdNAsTK06cWaPYDCxLeXJ6EqdEXCmzNDrkRF68=",
+        "lastModified": 1793840717,
+        "narHash": "sha256-05qeoMxajwx+leAlzA8+mIi7yH9Q1qvyf1ic4pw0Y5w=",
         "owner": "betmut",
         "repo": "nixvim-config",
-        "rev": "62bfacd5c2ce828af82f2887dc5b751aed2ee3bc",
+        "rev": "61d830eaa2241357f183a52a8f9064d454b7d1da",
         "type": "github"
       },
       "original": {
         "owner": "betmut",
-        "ref": "v0.1.2",
+        "ref": "v0.1.3",
         "repo": "nixvim-config",
         "type": "github"
       }
