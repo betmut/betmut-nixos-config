@@ -798,16 +798,16 @@
         ]
       },
       "locked": {
-        "lastModified": 1792803543,
-        "narHash": "sha256-G0PGn4k3FhfHErclWiQo2JI9hodqxLOd14K8okJzWRc=",
-        "owner": "betmut",
+        "lastModified": 1793604362,
+        "narHash": "sha256-uHv/Je7cQooSgdVY0pxPYe6FXUoFkxa/49nwFBSRj/Q=",
+        "owner": "Nomadcxx",
         "repo": "sysc-greet",
-        "rev": "b2392c78e752cae7c5e569ddec307c256b214667",
+        "rev": "6ce1053a598dc4f38b5c5e031435ac5583310d6d",
         "type": "github"
       },
       "original": {
-        "owner": "betmut",
-        "ref": "v1.3.0",
+        "owner": "Nomadcxx",
+        "ref": "v1.3.2",
         "repo": "sysc-greet",
         "type": "github"
       }

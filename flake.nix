@@ -38,7 +38,7 @@
     };
 
     sysc-greet = {
-      url = "github:betmut/sysc-greet/v1.3.0";
+      url = "github:Nomadcxx/sysc-greet/v1.3.2";
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
