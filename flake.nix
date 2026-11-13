@@ -48,7 +48,7 @@
     };
 
     nixvim = {
-      url = "github:betmut/nixvim-config/v0.1.3";
+      url = "github:betmut/nixvim-config/v0.1.4";
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
