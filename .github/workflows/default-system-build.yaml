@@ -11,6 +11,7 @@ jobs:
         include:
           - host: erdos
             os: ubuntu-latest
+        exclude:
           - host: nixos-install
             os: ubuntu-latest
             
