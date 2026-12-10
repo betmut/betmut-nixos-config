@@ -11,10 +11,6 @@ jobs:
         include:
           - host: erdos
             os: ubuntu-latest
-        exclude:
-          - host: nixos-install
-            os: ubuntu-latest
-            
     steps:
       - uses: actions/checkout@v4
 
