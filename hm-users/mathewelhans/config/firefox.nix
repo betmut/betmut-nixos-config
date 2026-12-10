@@ -65,9 +65,6 @@
         Block = [
           "*://*.tiktok.com/*"
           "*://*.facebook.com/*"
-          "*://*.instagram.com/*"
-          "*://*.quora.com/*"
-          "*://quora.com/*"
           "*://x.com/*"
         ];
       };

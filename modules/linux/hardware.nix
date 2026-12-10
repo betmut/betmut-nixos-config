@@ -1,4 +1,4 @@
-{pkgs, inputs, config, lib, modulesPath, ...}:{
+{config, lib, modulesPath, ...}:{
 
   imports = [ (modulesPath + "/installer/scan/not-detected.nix") ];
 
@@ -6,7 +6,7 @@
   nixpkgs.config = {
     allowUnfree = true;
     permittedInsecurePackages = [
-      "broadcom-sta-6.30.223.271-63-6.18.63"
+      "broadcom-sta-6.30.223.271-63-6.18.65"
       "firefox-esr-140-bin-unwrapped-140.17.0esr"
     ];
   };
