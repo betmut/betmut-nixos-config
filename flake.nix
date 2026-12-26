@@ -6,7 +6,7 @@
     };
 
     nixpkgs-stable = {
-      url = "github:nixos/nixpkgs/nixos-26.05";
+      url = "github:nixos/nixpkgs/nixos-26.11";
     };
 
     nixpkgs-stable-darwin = {
@@ -49,11 +49,6 @@
 
     nixvim = {
       url = "github:betmut/nixvim-config/v0.1.4";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
-
-    mangowm = {
-      url = "github:mangowm/mango/0.18.3";
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
@@ -123,7 +118,6 @@
       specialArgs = { inherit inputs pkgs-stable self;};
       modules = 
       (mkHomeUser "mathewelhans") ++ (mkHomeUser "guest") ++ [
-        inputs.mangowm.nixosModules.mango
         inputs.sysc-greet.nixosModules.default
         inputs.stylix.nixosModules.stylix
         inputs.agenix.nixosModules.default

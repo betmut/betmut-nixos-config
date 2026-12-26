@@ -72,8 +72,8 @@ for i = 1, 10 do
     end)
 end
 
-hl.bind(mainMod .. " + SHIFT + left", hl.dsp.focus({ workspace = "e-1" }))
-hl.bind(mainMod .. " + SHIFT + right", hl.dsp.focus({ workspace = "e+1" }))
+hl.bind(mainMod .. "+ CTRL + left", hl.dsp.focus({ workspace = "e-1" }))
+hl.bind(mainMod .. "+ CTRL + right", hl.dsp.focus({ workspace = "e+1" }))
 
 -- Example special workspace (scratchpad)
 hl.bind(mainMod .. " + S",         hl.dsp.workspace.toggle_special("magic"))

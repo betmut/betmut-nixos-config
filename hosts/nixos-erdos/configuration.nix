@@ -39,7 +39,6 @@ in
     #desktop Environments
     (desktopEnvironmentPath + /hyprland/hyprland.nix)
     (desktopEnvironmentPath + /sway/sway.nix)
-    (desktopEnvironmentPath + /mango/mango.nix)
   ];
 
   #Environment Variables
