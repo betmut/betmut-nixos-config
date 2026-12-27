@@ -7,5 +7,4 @@ nix flake update nixpkgs \
                  sysc-greet \
                  home-manager \
                  double-minegrub-menu \
-		 nixvim \
-		 mangowm
+		 nixvim
