@@ -1,4 +1,4 @@
-{config, pkgs, lib, ... }: 
+{config, inputs, pkgs, lib, ... }: 
 let
   config-files = lib.filesystem.listFilesRecursive ./config;
   system-wide-path = ../../desktop-environment;
@@ -12,6 +12,7 @@ in
     
   #Packages
   home.packages = with pkgs; [
+    inputs.nixvim.packages.${pkgs.stdenv.hostPlatform.system}.default
     btop 
     cmatrix 
     brightnessctl 
@@ -45,6 +46,20 @@ in
   xdg.configFile = {
     "swappy/config".source = ./config/swappy/config;
   };
+
+  # Sway and Niri Config file
+  xdg.configFile = {
+    "sway/config".source = system-wide-path + "/sway/config";
+    "niri/config.kdl".source = system-wide-path + "/niri/config.kdl";
+  };
+
+  # Mango Config files
+  #xdg.configFile = {
+  #  "mango/autostart.conf" = system-wide-path + "/mango/autostart.conf";
+  #  "mango/config.conf" = system-wide-path + "/mango/config.conf";
+  #  "mango/env.conf" = system-wide-path + "/mango/env.conf";
+  #  "mango/keybinds.conf" = system-wide-path + "/mango/keybinds.conf";
+  #};
 
    # Hyprlock config files
   xdg.configFile = {

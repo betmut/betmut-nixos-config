@@ -6,7 +6,7 @@
     };
 
     nixpkgs-stable = {
-      url = "github:nixos/nixpkgs/nixos-26.05";
+      url = "github:nixos/nixpkgs/nixos-26.11";
     };
 
     nixpkgs-stable-darwin = {
@@ -38,7 +38,17 @@
     };
 
     sysc-greet = {
-      url = "git+https://codeberg.org/betmut/sysc-greet";
+      url = "github:Nomadcxx/sysc-greet/v1.3.2";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+
+    double-minegrub-menu = {
+        url = "github:Lxtharia/double-minegrub-menu/main";  
+        inputs.nixpkgs.follows = "nixpkgs";
+    };
+
+    nixvim = {
+      url = "github:betmut/nixvim-config/v0.1.4";
       inputs.nixpkgs.follows = "nixpkgs";
     };
 

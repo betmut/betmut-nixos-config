@@ -11,9 +11,6 @@ jobs:
         include:
           - host: weierstrass
             os: ubuntu-latest
-          - host: nixos-install
-            os: ubuntu-latest
-            
     steps:
       - uses: actions/checkout@v4
 
